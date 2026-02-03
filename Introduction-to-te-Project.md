@@ -5,3 +5,6 @@ We are currently doing a software project about a turn-based videogame with myth
 We are using SCRUM approach for the process development and, for the first realese, we need to create something visually attractive for our costumer on java console.
 
 # Let's become legends by defeating miths!!.
+
+## Definition of the Game
+This is a Story Game that will be played by Stages. In this game you will play in pairs as heroes to defeat some enemies using elemental powers. 
