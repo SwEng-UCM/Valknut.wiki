@@ -7,4 +7,4 @@ We are using SCRUM approach for the process development and, for the first reale
 # Let's become legends by defeating myths!!
 
 ## Definition of the Game
-This is a Story Game that will be played by Stages. In this game you will play in pairs as heroes to defeat some enemies using elemental powers. The characters will have the possibility to level up their element powers by winning experience. 
+This is a **Story Game** that will be played by Stages. In this game **you will play in pairs** as heroes to defeat some enemies **using elemental powers**. The characters will have the possibility to **level up their element powers** by winning experience. 
