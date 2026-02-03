@@ -1,0 +1,1 @@
+In this sidebar you will we able to browse throught the different Porject's Sprints.
