@@ -4,3 +4,5 @@ As a player, I want an inmersive story so I have motivation to keep playing.
 # User Story 2 Gameplay
 As a player, I want to have different ways of completing a level so that every playthrough feels different to the last.
 
+# User Story 3 Enemies
+As a player, I want to have a way of leveling up so that I feel my progress throughout the game
