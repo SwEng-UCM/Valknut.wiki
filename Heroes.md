@@ -1,10 +1,12 @@
 # Introduction
 The heroes will be four demigods, each one related to one element, except the blood since every heroe will be half human.
 
-FREYA'S CHILD => Related to nature.
+FREYA'S BELOVED CHILD => Related to nature. // Man
 
-LOKI'S FORGOTTEN CHILD => Related to chaos.
+LOKI'S FORGOTTEN CHILD => Related to chaos. //Woman
 
-SKADI'S CHILD => Related to ice.
+SKADI'S SILENT CHILD => Related to ice. //Woman
+
+VIDAR'S ANGRY CHILD => Related to fire. //Man
 
 
