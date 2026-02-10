@@ -11,3 +11,4 @@ Choose your hero and start your adventure!
 
 # Chapter 1
 
+Welcome <heroName>! For your journey to Vahalla you will need to 
