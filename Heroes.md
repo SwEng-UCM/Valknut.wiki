@@ -13,9 +13,13 @@ VIDAR'S RILED CHILD => Related to fire. //Man
 The heros channel a rune to use their main powers. Each element has a rune related to:
 
 FIRE => CWEORTH
+
 ICE => ISAZ
+
 NATURE => FEHU
+
 BLOOD => MANNAZ
+
 CHAOS => THURISAZ 
 
 
