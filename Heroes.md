@@ -7,6 +7,6 @@ LOKI'S FORGOTTEN CHILD => Related to chaos. //Woman
 
 SKADI'S SILENT CHILD => Related to ice. //Woman
 
-VIDAR'S ANGRY CHILD => Related to fire. //Man
+VIDAR'S RILED CHILD => Related to fire. //Man
 
 
