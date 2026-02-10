@@ -8,4 +8,5 @@ To enter Valhalla you need to die in heroic battle with a weapon in hand. Your g
 Choose your hero and start your adventure!
 
 -> Hero 1
+
 -> Hero 2
