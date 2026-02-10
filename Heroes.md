@@ -9,4 +9,13 @@ SKADI'S SILENT CHILD => Related to ice. //Woman
 
 VIDAR'S RILED CHILD => Related to fire. //Man
 
+# Powers
+The heros channel a rune to use their main powers. Each element has a rune related to:
+
+FIRE => CWEORTH
+ICE => ISAZ
+NATURE => FEHU
+BLOOD => MANNAZ
+CHAOS => THURISAZ 
+
 
