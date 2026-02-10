@@ -11,8 +11,8 @@ Choose your hero and start your adventure!
 
 # Chapter 1
 
-Welcome <heroName1> and <heroName2> ! For your journey to Vahalla you will first need to find an appropiate weapon. These weapons can be obtained by defeating the most powerful enemies along your journey. 
+Welcome heroName1 and heroName2 ! For your journey to Vahalla you will first need to find an appropiate weapon. These weapons can be obtained by defeating the most powerful enemies along your journey. 
 
-There are rumors a tribe of <enemies1> have taken camp/refuge/over a nearby forest/cave/town. If you defeat them you may find clues to the location of a powerful foe whose weapon collection you can pillage.
+There are rumors a tribe of enemies1 have taken camp/refuge/over a nearby forest/cave/town. If you defeat them you may find clues to the location of a powerful foe whose weapon collection you can pillage.
 
 Good luck in your journey heroes!
