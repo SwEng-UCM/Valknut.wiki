@@ -16,3 +16,14 @@ Welcome heroName1 and heroName2 ! For your journey to Vahalla you will first nee
 There are rumors a tribe of enemies1 have taken camp/refuge/over a nearby forest/cave/town. If you defeat them you may find clues to the location of a powerful foe whose weapon collection you can pillage.
 
 Good luck in your journey heroes!
+
+// Here you go to the first enemy- tutorial battle ig, and defeat them.
+
+Congratulations on your victory. You've now reached an intersection. Which path will you follow? 
+
+-- You can see a habitatOfEnemie1 to the right and habitatOfEnemie2.
+
+-> your choice!
+
+// Here you have the second battle
+
