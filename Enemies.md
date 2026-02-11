@@ -4,14 +4,22 @@ There will be several enemies, each one related to one element.
 # Basic Enemies
 
 Ice Giant:
-
 Attack: The giant swings his club in your direction
-
 Element: Ice
 
 Fire Giant:
-
 Attack: The flaming monster charges at you with its sword
-
 Element: Fire
+
+Animal Shapeshifter:
+Attack: In his animal form the shapeshifter slashes you with its claws
+Element: Chaos
+
+Berserker:
+Attack: The warrior launches a barrage of punches and axe slashes
+Element: Blood
+
+Elf:
+Attack: Chanels the magic of the runes to harm you
+Element: Nature
 
