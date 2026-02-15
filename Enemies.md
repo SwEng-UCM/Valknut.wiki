@@ -5,31 +5,31 @@ There will be several enemies, each one related to one element.
 
 Ice Giant:
 
-Attack: The giant swings his club in your direction
+Attack --> The giant swings his club in your direction
 
-Element: Ice
+Element --> Ice
 
 Fire Giant:
 
-Attack: The flaming monster charges at you with its sword
+Attack --> The flaming monster charges at you with its sword
 
-Element: Fire
+Element --> Fire
 
 Animal Shapeshifter:
 
-Attack: In his animal form the shapeshifter slashes you with its claws
+Attack --> In his animal form the shapeshifter slashes you with its claws
 
-Element: Chaos
+Element --> Chaos
 
 Berserker:
 
-Attack: The warrior launches a barrage of punches and axe slashes
+Attack --> The warrior launches a barrage of punches and axe slashes
 
-Element: Blood
+Element --> Blood
 
 Elf:
 
-Attack: Chanels the magic of the runes to harm you
+Attack --> Chanels the magic of the runes to harm you
 
-Element: Nature
+Element --> Nature
 
