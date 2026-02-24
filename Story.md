@@ -27,3 +27,19 @@ Congratulations on your victory. You've now reached an intersection. Which path 
 
 // Here you have the second battle
 
+In the distance you can see a frozen palace. Could the enemy you're hoping to mee reside there? Keep moving forward, heores, and find your weapon! <-- Review this it sound sooo corny!!!
+
+
+When you arrive to the palace you can see a collection of powerful looking weapons and in th center of the room, and a the center a familiar harmmer. 
+It's Mjölnir, Thor's divine weapon! This must be Thrym's palace. 
+
+
+
+
+# Relevant mythology  + info
+--*** Thrym's enemy information page should have a brief line like "he stole Thor's hammer Mjǫlnir; king of the ice gigants"
+
+--*** In Norse mythology, Valkyries ("choosers of the slain") are female figures who select heroes fallen in battle and guide their souls to Valhalla, Odin’s majestic hall. They act as messengers of fate, often choosing half of the warriors for Valhalla, while the goddess Freyja claims the rest for Fólkvangr.
+
+
+
