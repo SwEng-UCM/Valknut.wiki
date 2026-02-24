@@ -33,7 +33,9 @@ In the distance you can see a frozen palace. Could the enemy you're hoping to me
 When you arrive to the palace you can see a collection of powerful looking weapons and in th center of the room, and a the center a familiar harmmer. 
 It's Mjölnir, Thor's divine weapon! This must be Thrym's palace. 
 
+// Here you have your first boss battle against Thrym
 
+// Afterwards, you should be able to equip one of the weapons he drops
 
 
 # Relevant mythology  + info
