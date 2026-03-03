@@ -34,10 +34,16 @@ Attack --> Chanels the magic of the runes to harm you
 Element --> Nature
 
 # Bosses
-Fisrt Boss: Thrym. Thrym was the giant who stole Thor's hammer. 
-He is the king of ice giants.
-## Special mechanics:
- - Has more life 
- - Has two attributes : Ice and chaos
- - Can change attacks depending on the weapon he uses (more damage to individual / hits all players at once) 
+Fisrt Boss: Thrym. Thrym was the giant who stole Thor's hammer. He is the king of ice giants.
+
+Special mechanic --> Can change attacks depending on the weapon he uses (more damage to individual / hits all players at once) 
+
+Attack -->
+
+Element --> Ice
+
+Second Boss: Fafnir. A dwarf turned into a fiery dragon.
+
+
+
 
