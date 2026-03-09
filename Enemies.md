@@ -7,11 +7,15 @@ Ice Giant:
 
 Attack --> The giant swings his club in your direction
 
+Elemental attack --> The monster uses its magic to call upon a blizzard to freeze you
+
 Element --> Ice
 
 Fire Giant:
 
 Attack --> The flaming monster charges at you with its sword
+
+Elemental attack --> The giant uses his fiery breath and unleashes a fire torrent angainst you
 
 Element --> Fire
 
@@ -19,17 +23,23 @@ Animal Shapeshifter:
 
 Attack --> In his animal form the shapeshifter slashes you with its claws
 
+Elemental attack --> Using all of their power the shapeshifter tranforms into a giant bear to maul you
+
 Element --> Chaos
 
 Berserker:
 
 Attack --> The warrior launches a barrage of punches and axe slashes
 
+Elemental attack --> The berserker drinks its potion and lunges torwards you with amplified strength and might 
+
 Element --> Blood
 
 Elf:
 
 Attack --> Chanels the magic of the runes to harm you
+
+Elemental attack --> The elf uses the rune of Frey to manipulate the sorrounding nature and make it attack you
 
 Element --> Nature
 
