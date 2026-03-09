@@ -48,7 +48,9 @@ Fisrt Boss: Thrym. Thrym was the giant who stole Thor's hammer. He is the king o
 
 Special mechanic --> Can change attacks depending on the weapon he uses (more damage to individual / hits all players at once) 
 
-Attack -->
+Attack --> Thrym attacks you with his gigantic axe, leaving a huge hole on the floor under you
+
+Special attack 1 -->
 
 Element --> Ice
 
