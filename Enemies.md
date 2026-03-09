@@ -50,7 +50,11 @@ Special mechanic --> Can change attacks depending on the weapon he uses (more da
 
 Attack --> Thrym attacks you with his gigantic axe, leaving a huge hole on the floor under you
 
-Special attack 1 -->
+Special attack 1 (multi hit) --> Thrym throws Mjolnir at you, and it ricochets between you and your partners
+
+Special attack 2 (ignores defend) --> Thrym commands Summarbrander and makes it slash you
+
+Special attack 3 (always hits) --> Thrym throws Gungnir torwards you, and it doesn't stop until it reaches you
 
 Element --> Ice
 
