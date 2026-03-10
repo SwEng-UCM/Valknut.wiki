@@ -54,7 +54,7 @@ Special attack 1 (multi hit) --> Thrym throws Mjolnir at you, and it ricochets b
 
 Special attack 2 (ignores defend) --> Thrym commands Summarbrander and makes it slash you
 
-Special attack 3 (always hits) --> Thrym throws Gungnir torwards you, and it doesn't stop until it reaches you
+Special attack 3 (always hits and can hit heroes that run away this turn) --> Thrym throws Gungnir torwards you, and it doesn't stop until it reaches you
 
 Element --> Ice
 
