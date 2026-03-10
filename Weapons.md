@@ -39,5 +39,4 @@ SP: It can ricochet between enemies
 # Weapon info
 Each weapon needs to have: 
 - Some sort of special mechanique
-- A % or set-number increase for some stats (maybe up to 3?)
-- An element it attacks with / has better affinity with.
+- An element it attacks with. //Or smthng
