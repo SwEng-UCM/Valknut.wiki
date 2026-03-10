@@ -3,7 +3,7 @@ Weapons dropped by Thrym:
 - The Vanir Freyr has an unnamed sword that is one of the few weapons that is capable of fighting on its own
 
 Element: Nature
-
+SP: Ignores defend
 
 - Gram (Old Norse: Gramr, "ill-tempered"), is a magical sword wielded by the hero Sigurd. He uses it to slay Fafnir, a dwarf transformed into a dragon.
 
