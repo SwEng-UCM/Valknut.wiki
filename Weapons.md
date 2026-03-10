@@ -4,21 +4,26 @@ Weapons dropped by Thrym:
 
 Element: Nature
 
+
 - Gram (Old Norse: Gramr, "ill-tempered"), is a magical sword wielded by the hero Sigurd. He uses it to slay Fafnir, a dwarf transformed into a dragon.
 
-Element: ChaosBlood
+Element: Blood
 
 - Gungnir (/ˈɡʌŋ.nɪər/, "the rocking") is the spear of the god Odin. It is said to always hit the target of the attacker.
 
-Element: FireIce
+Element: Ice
+SP: Always hits the target (ignores run/dodge)
 
 - Hǫfuð ("man-head",[7] Norwegian hovud, Danish hoved, Swedish huvud and Icelandic höfuð) is the sword of the Æsir Heimdall.
 
-Element: IceBlood
+Element: Chaos
 
 - Mjölnir is Thor's hammer, used both as a weapon and as a spiritual focus with which to perform divine acts. 
 
 Element: Fire
+SP: It can ricochet between enemies
+
+
 
 //Elements can be changed around
 
