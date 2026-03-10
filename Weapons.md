@@ -1,6 +1,6 @@
 # Where do you get them?
 Weapons dropped by Thrym: 
-- The Vanir Freyr has an unnamed sword that is one of the few weapons that is capable of fighting on its own
+- The Vanir Freyr has a magical sword Summarbrander  that is one of the few weapons that is capable of fighting on its own and can cut through anything
 
 Element: Nature
 SP: Ignores defend
