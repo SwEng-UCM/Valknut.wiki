@@ -11,6 +11,8 @@ VIGGO, VIDAR'S FURIOUS CHILD --> Related to fire. //Man
 
 MAGNI, MORTAL CHILD --> Only Blood. // NonBinary
 
+CUSTOM CHARACTER
+
 # Powers
 The heros channel a rune to use their main powers. Each element has a rune related to:
 
