@@ -1,13 +1,15 @@
 # Introduction
-The heroes will be four demigods, each one related to one element, except the blood since every heroe will be half human.
+The heroes will be four demigods and a mortal, each one related to one element, except the blood since every heroe will be half human.
 
-FREYA'S BELOVED CHILD => Related to nature. // Man
+DAGFINN, FREYA'S BELOVED CHILD --> Related to nature. // Man
 
-LOKI'S FORGOTTEN CHILD => Related to chaos. //Woman
+MARA, LOKI'S FORGOTTEN CHILD --> Related to chaos. //Woman
 
-SKADI'S SILENT CHILD => Related to ice. //Woman
+JORUNN, SKADI'S SILENT CHILD --> Related to ice. //Woman
 
-VIDAR'S RILED CHILD => Related to fire. //Man
+VIGGO, VIDAR'S FURIOUS CHILD --> Related to fire. //Man
+
+MAGNI, MORTAL CHILD --> Only Blood. // NonBinary
 
 # Powers
 The heros channel a rune to use their main powers. Each element has a rune related to:
