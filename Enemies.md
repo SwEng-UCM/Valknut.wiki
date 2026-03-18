@@ -43,8 +43,16 @@ Elemental attack --> The elf uses the rune of Frey to manipulate the sorrounding
 
 Element --> Nature
 
+Draugur:
+
+Attack -->
+
+Elemental attack -->
+
+Element --> Chaos
+
 # Bosses
-Fisrt Boss: Thrym. Thrym was the giant who stole Thor's hammer. He is the king of ice giants.
+Fisrt Boss: Thrym, the king of ice giants.
 
 Special mechanic --> Can change attacks depending on the weapon he uses (more damage to individual / hits all players at once) 
 
@@ -58,7 +66,13 @@ Special attack 3 (always hits and can hit heroes that run away this turn) --> Th
 
 Element --> Ice
 
-Second Boss: Fafnir. A dwarf turned into a fiery dragon.
+Second Boss: Draugur horde, undead army.
+
+Third Boss: Fafnir, the dwarf turned into a fiery dragon.
+
+Fourth Boss: Sköll and Hati, the wolfs that chase the stars.
+
+Fifth Boss: ?
 
 
 
