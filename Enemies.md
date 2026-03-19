@@ -70,7 +70,17 @@ Element --> Ice
 
 Second Boss: Draugur horde, undead army.
 
+Special mechanic --> No big boss, lots of enemies instead
+
 Third Boss: Fafnir, the dwarf turned into a fiery dragon.
+
+Special mechanic --> Leave you burning with the special attack? (damage over time)
+
+Attack --> Fafnir sends you flying with a powerful wingbeat
+
+Special attack --> Fafnir makes fire rain down from the skies, burning you and everything near you
+
+Element --> Fire
 
 Fourth Boss: Sköll and Hati, the wolfs that chase the stars.
 
