@@ -1,6 +1,8 @@
 # Introduction 
 There will be several enemies, each one related to one element.
 
+//Elemental attacks are still in discussion
+
 # Basic Enemies
 
 Ice Giant:
@@ -45,9 +47,9 @@ Element --> Nature
 
 Draugur:
 
-Attack -->
+Attack --> The undead warrior picks up his weapon and lunges at you with a freezing glare.
 
-Elemental attack -->
+Elemental attack --> The draugur engulfes you in darkness and attacks you emerging from the dark.
 
 Element --> Chaos
 
@@ -73,7 +75,6 @@ Third Boss: Fafnir, the dwarf turned into a fiery dragon.
 Fourth Boss: Sköll and Hati, the wolfs that chase the stars.
 
 Fifth Boss: ?
-
 
 
 
