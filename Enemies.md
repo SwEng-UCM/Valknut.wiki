@@ -84,6 +84,9 @@ Element --> Fire
 
 Fourth Boss: Sköll and Hati, the wolfs that chase the stars.
 
+Special mechanic --> When one attacks the other does a follow up attack (weaker than a normal attack)
+
+
 Fifth Boss: ?
 
 
