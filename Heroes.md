@@ -1,9 +1,9 @@
 # Introduction
 The heroes will be four demigods and a mortal, each one related to one element, except the blood since every heroe will be half human.
 
-DAGFINN, FREYA'S BELOVED CHILD --> Related to nature. // Man
+GERSEMI, FREYA'S BELOVED CHILD --> Related to nature. // Man
 
-MARA, LOKI'S FORGOTTEN CHILD --> Related to chaos. //Woman
+VÁLI, LOKI'S FORGOTTEN CHILD --> Related to chaos. //Woman
 
 JORUNN, SKADI'S SILENT CHILD --> Related to ice. //Woman
 
