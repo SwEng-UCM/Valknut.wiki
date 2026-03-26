@@ -30,7 +30,7 @@ In this sprint we:
  - Implemented the level up system, so now the enemies drop experience when you defeat them, and the heroes attributes increase upon level up
  - Created the Stat command, that displays the heroes current stats
  - Started dividing the code following the MVC model
- - Added exceptions to aovid crashing the game when we mistype something
+ - Added exceptions to avoid crashing the game when we mistype something
 
 
 # Sprint Retrospective
