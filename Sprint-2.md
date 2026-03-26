@@ -38,7 +38,7 @@ In this sprint we:
 
 We made good progress on our game, the level up system and the heroe's attributes.
 Also, our code became easier to understand and expand for future sprints, and it's now safer thanks to the exceptions.
-Ona different note, our communication improved and this time around everyone was on the same page of what needed to be done.
+On a different note, our communication improved and this time around everyone was on the same page of what needed to be done.
 
 ## What went wrong?
 We forgot to create a gitignore file, so our commits were messy and bigger than necessary. This is now fixed
