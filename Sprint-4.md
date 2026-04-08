@@ -34,7 +34,7 @@ In this sprint we:
  - Got the whole story into the messages class, and fixed it for inserting the names of the heroes in the furure easily
  - Decided how the attacks / weapons are going to work exactly
  - Finally did all previous sprint recaps 
- - Make some music concepts for the soundtrack
+ - Made some music concepts for the soundtrack
 
 # Sprint Retrospective
 ## What went well?
