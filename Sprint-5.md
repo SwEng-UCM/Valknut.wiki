@@ -1,0 +1,77 @@
+# Sprint Planning
+
+##  User Story 1: As a player, I want the game to Implement the wheel of element mechanic to varie the combat
+
+Implement the wheel of elements mechanic: e.g ice is weak to fire and chaos.
+
+## User Story 2: As a player i want different enemies to have different messages for their actions to better understand what the enemies are doing
+
+Create messages for the enemies and dd them to the messages class.
+
+## User Story 3: As a user, I want an automatic player for when i'm alone
+
+Create the strategy of the automatic player (first version)
+
+
+## User Story 4: As a team member , i want Sprint 4 review & Sprint 5 planning to be done timely
+
+Update the wiki with sprint 4, and do the sprint five planning when we finish planning, not when we finish the sprint
+
+## User Story 5: As a player, I want to be able to save and load games for a better experience
+
+We need to have a save and load command for the game, so that the player can interrupt the game and continue later 
+
+## User Story 6: As a coder, i need to Fix Stat command (again)
+
+Stat is back to counting as a player turn. Come on guys it's the third time already
+
+## User Story 7: As a player, i want to create my own character to feel more invested
+
+Give the option to create your own character: we could do it something like:
+Enter name:
+Enter genre:
+Enter god:
+(so your get: Name son/daughter/descendant of GodName)
+Enter affinity:
+And then you get like 6/7 points to distribute among your stats with maybe limitations (to be decided).
+
+## User Story 8: As a player, I want to have the rest of the characters added to the GUI to be able to select them
+
+* Create the sprites for the other heroes
+* Add a picture of the to the charachter selection screen
+* Sync the logic
+
+## User Story 9: As a player I want the the enemies to be added to the GUI to be able to see what i'm fighting
+
+* Finish creating the normal enemies sprites
+* Dispay them in the combat screen
+* Sync the logic
+
+## User story 10: As a player, I want the USE ITEM to work to be able to use my items
+
+Sync the USE ITEM button to the logic of the game and decide how the items are going to be displayed.
+
+## User Story 11: 
+
+
+
+## User Story 12: 
+
+
+
+## User story 13:
+
+
+
+# Sprint Review
+In this sprint we:
+ 
+# Sprint Retrospective
+## What went well?
+
+
+
+## What went wrong?
+
+
+## What could be improved? 
