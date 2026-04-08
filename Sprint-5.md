@@ -55,9 +55,9 @@ Sync the USE ITEM button to the logic of the game and decide how the items are g
 
 Try https://planningpokeronline.com/ for task weighing.
 
-## User Story 12: 
+## User Story 12: As a team member, I want a better logo
 
-
+Please change the colors so it looks a bit less fascist!
 
 ## User story 13:
 
