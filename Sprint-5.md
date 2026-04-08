@@ -51,9 +51,9 @@ And then you get like 6/7 points to distribute among your stats with maybe limit
 
 Sync the USE ITEM button to the logic of the game and decide how the items are going to be displayed.
 
-## User Story 11: 
+## User Story 11: As a team member, I want to try planning poker for task weighing
 
-
+Try https://planningpokeronline.com/ for task weighing.
 
 ## User Story 12: 
 
