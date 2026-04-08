@@ -59,8 +59,14 @@ Try https://planningpokeronline.com/ for task weighing.
 
 Please change the colors so it looks a bit less fascist!
 
-## User story 13:
+## User story 13: As a coder, I want to have the functions that adapt the story
 
+Our story needs to be adapted to:
+
+*     Number of players
+*     Players names
+
+Make the functions in the Story class that adapt the default text to our players.
 
 
 # Sprint Review
