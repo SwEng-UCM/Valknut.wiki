@@ -21,31 +21,31 @@ Update the wiki with sprint 4, and do the sprint five planning when we finish pl
 
 We need to have a save and load command for the game, so that the player can interrupt the game and continue later 
 
-## User Story 8: As a player, I want to have the rest of the characters added to the GUI to be able to select them
+## User Story 6: As a player, I want to have the rest of the characters added to the GUI to be able to select them
 
 * Create the sprites for the other heroes
 * Add a picture of the to the charachter selection screen
 * Sync the logic
 
-## User Story 9: As a player I want the the enemies to be added to the GUI to be able to see what i'm fighting
+## User Story 7: As a player I want the the enemies to be added to the GUI to be able to see what i'm fighting
 
 * Finish creating the normal enemies sprites
 * Dispay them in the combat screen
 * Sync the logic
 
-## User story 10: As a player, I want the USE ITEM to work to be able to use my items
+## User story 8: As a player, I want the USE ITEM to work to be able to use my items
 
 Sync the USE ITEM button to the logic of the game and decide how the items are going to be displayed.
 
-## User Story 11: As a team member, I want to try planning poker for task weighing
+## User Story 9: As a team member, I want to try planning poker for task weighing
 
 Try https://planningpokeronline.com/ for task weighing.
 
-## User Story 12: As a team member, I want a better logo
+## User Story 10: As a team member, I want a better logo
 
 Please change the colors so it looks a bit less fascist!
 
-## User story 13: As a coder, I want to have the functions that adapt the story
+## User story 11: As a coder, I want to have the functions that adapt the story
 
 Our story needs to be adapted to:
 
