@@ -82,4 +82,4 @@ We advanced more than we thought, specially with the command pattern. One of our
 - Lack of revieweing
 
 ## What could be improved? 
-We should try to emember doing the commits referencing the taks, and mostly try to keep to our takss and stop making new issues along the way before finishing our assigned tasks. We shold really start assigning a reviewer to tasks after someoe completeds it.
+We should try to remember doing the commits referencing the taks, and mostly try to keep to our takss and stop making new issues along the way before finishing our assigned tasks. We shold really start assigning a reviewer to tasks after someoe completeds it.
