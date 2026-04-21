@@ -21,20 +21,6 @@ Update the wiki with sprint 4, and do the sprint five planning when we finish pl
 
 We need to have a save and load command for the game, so that the player can interrupt the game and continue later 
 
-## User Story 6: As a coder, i need to Fix Stat command (again)
-
-Stat is back to counting as a player turn. Come on guys it's the third time already
-
-## User Story 7: As a player, i want to create my own character to feel more invested
-
-Give the option to create your own character: we could do it something like:
-Enter name:
-Enter genre:
-Enter god:
-(so your get: Name son/daughter/descendant of GodName)
-Enter affinity:
-And then you get like 6/7 points to distribute among your stats with maybe limitations (to be decided).
-
 ## User Story 8: As a player, I want to have the rest of the characters added to the GUI to be able to select them
 
 * Create the sprites for the other heroes
@@ -71,13 +57,29 @@ Make the functions in the Story class that adapt the default text to our players
 
 # Sprint Review
 In this sprint we:
+* Implemented the save / load function of the game with the memento pattern
+* Divided the code following the command pattern
+* Finished adapting th story for printing
+* Finally tried planning poker for task weighting
+* Made some music and sound effects for our game
+* Implemented the wheel of elements for the weak / strong against combat mechaninque
+* Updated the logo so it looks better 
+* Did an overhaul of the GUI
+* Implemented a first version of the autmatic player
+* Started the online multiplayer
+* Advanced the sprites for the enemies and heroes
  
 # Sprint Retrospective
 ## What went well?
-
+We advanced more than we thought, specially with the command pattern. One of our teamates came back so we were able to do more tasks.
 
 
 ## What went wrong?
-
+- Some members did tasks that weren't assigned to them
+- Underestimated the complexity of multiplayer online 
+- Unexpected overhaul of the GUI
+- We keep fprgetting to do commits related to te issues
+- Lack of revieweing
 
 ## What could be improved? 
+We should try to emember doing the commits referencing the taks, and mostly try to keep to our takss and stop making new issues along the way before finishing our assigned tasks. We shold really start assigning a reviewer to tasks after someoe completeds it.
