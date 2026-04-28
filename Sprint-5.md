@@ -71,7 +71,7 @@ In this sprint we:
  
 # Sprint Retrospective
 ## What went well?
-We advanced more than we thought, specially with the command pattern. One of our teamates came back so we were able to do more tasks.
+We advanced more than we thought, specially with the command pattern. One of our teamates came back so we were able to do more tasks than we initially thought.
 
 
 ## What went wrong?
@@ -82,4 +82,4 @@ We advanced more than we thought, specially with the command pattern. One of our
 - Lack of revieweing
 
 ## What could be improved? 
-We should try to remember doing the commits referencing the taks, and mostly try to keep to our takss and stop making new issues along the way before finishing our assigned tasks. We shuold really start assigning a reviewer to tasks after someone completeds it.
+We should try to remember doing the commits referencing the tasks, and mostly try to keep to our takss and stop making new issues along the way before finishing our assigned tasks. We should really start assigning a reviewer to tasks after someone completes it.
