@@ -77,10 +77,24 @@ Finish the combat screen:
 * Create the Info panel with names and lives of heroes and enemies
 * Make it so when you press a button the become invisible and the text with the action shows up in that space (EX: you press attack, the buttons disappear, you click an ice gigant, a text saying ([hero name] attack ice gigant with [movement name], it was [super effective / it was weak] your made [amount of damage] )
 
+## User Story 11: As a player I want a final battle that culminates my journey through the game
+Create the final battle with its unique mechanics
 
+## User Story 12: As a team member, I want the save mechanism updated after the new changes in game code.
+Update the saving/loading for the infected heros and ther changes
 
 # Sprint Review
 In this sprint we:
+* Finished fully integrating the story
+* Added extra game over and game clear screens
+* Implemented the final battle mechanics
+* Updated the load/save to adapt to the new code
+* We fixed Use Item  and Stats command (this time for real) 
+* We made very good advances on the multiplayer
+* 
+
+
+
 
  
 # Sprint Retrospective
