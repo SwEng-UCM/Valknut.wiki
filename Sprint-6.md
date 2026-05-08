@@ -100,9 +100,16 @@ In this sprint we:
 # Sprint Retrospective
 ## What went well?
 
+We finished the major tasks 
+Everyone worked on their assigned tasks
+Better and more frequent reviews
+More frequent commits
 
 
 ## What went wrong?
 
-## What could be improved? 
+We still forgot to review a couple of things
+Some unexpected complications at the end of the sprint (coding - difficulty wise)
+Lots of last minute ideas
+Understimated the size of the project as a whole 
 
